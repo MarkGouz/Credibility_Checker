@@ -1,0 +1,11 @@
+{
+    "manifest_version": 3,
+    "name": "Credibility Checker",
+    "version": "1.0",
+    "description": "Check the credibility of articles using Google's Gemini.",
+    "permissions": ["activeTab", "scripting"],
+    "action": {
+      "default_popup": "popup.html"
+    }
+  }
+  
